@@ -104,13 +104,14 @@
         const isSpecialEffectEnabled = true; 
 
         const menuData = [
-            category: "😋 ເມນູໃໝ່ ນ່າກິນ 🍧",
+            {
+                category: "😋 ເມນູໃໝ່ ນ່າກິນ 🍧",
                 items: [
                     { id: 991, name: "ບິງຊູສະຕໍເບີລີ້ຊັອກຊິບ🍓🍫✨", price: 99000, img: "https://lh3.googleusercontent.com/d/1QMfjoW4_2fKmdff7QA-dn_d3Feyrpr6N", hasOption: true, optionType: "bingsu", available: true },
                     { id: 992, name: "ໄກ່ເຜັດເກົາຫຼີ✨", price: 35000, img: "https://lh3.googleusercontent.com/d/1m0nWPdFUeNHJpTHayTp7w9z-hTgJdBXT", hasOption: true, optionType: "rice", available: true }
-        ]
+                ]
             },
-         {
+            {
                 category: "🍧 ເມນູບິງຊູ (ເລືອກທັອບປິ້ງໄດ້)",
                 items: [
                     { id: 18, name: "ບິງຊູສະຕໍເບີລີ້ຊັອກຊິບ🍓🍫", price: 99000, img: "https://lh3.googleusercontent.com/d/1QMfjoW4_2fKmdff7QA-dn_d3Feyrpr6N", hasOption: true, optionType: "bingsu", available: true },
@@ -167,13 +168,11 @@
             }
         ];
 
-        // 🍳 ท็อปปิ้งสำหรับหมวดข้าว (เพิ่มไข่ดาว, พิเศษเนื้อสัตว์ ฯลฯ)
         const riceOptionsData = [
             { name: "ເຜັດ   x1", price: 0 },
             { name: "ເຜັດ   x2", price: 0 }
         ];
 
-        // 🍧 ท็อปปิ้งสำหรับหมวดบิงຊູ
         const toppingsData = [
             { name: "ຊອດຊັອກໂກແລັດ", price: 5000 },
             { name: "ນົມຂົ້ນຫວານ", price: 5000 },
@@ -272,10 +271,9 @@
             const modalOptionLabel = document.getElementById('modalOptionLabel');
             toppingContainer.innerHTML = '';
 
-            // ตรวจสอบว่าเป็นหมวดข้าวหรือบิงຊູ เพื่อแสดงรายการเลือกเสริมที่ถูกต้อง
             let optionsList = [];
             if (item.optionType === "rice") {
-                modalOptionLabel.innerText = "ເລືອກເພີ່ມເຕີມ (ຳສລັບເມນູເຂົ້າ)";
+                modalOptionLabel.innerText = "ເລືອກເພີ່ມເຕີມ (ระดับความเผ็ด)";
                 optionsList = riceOptionsData;
             } else {
                 modalOptionLabel.innerText = "ເລືອກທັອບປິ້ງເພີ່ມ (ສຳລັບບິງຊູ)";
@@ -615,7 +613,7 @@
 
             } catch (error) {
                 console.error("Submission Error:", error);
-                alert('❌ ບໍ່ສາມາດສົ່ງອໍເດີ້ໄດ້ເນື່ອງຈາກເກີດຂໍ້ຜິດພາດ (ເຊີບເວີມີບັນຫາ ຫຼື ເນັດຫຼຸດ)\nກະລຸນາກົດປຸ່ມ "ຢືນຢັນ" ใหມ່ອີກຄັ້ງ');
+                alert('❌ ບໍ່ສາມາດສົ່ງອໍເດີ້ໄດ້ເນື່ອງຈາກເກີດຂໍ້ຜິດພາດ (ເຊີບເວີມີບັນຫາ ຫຼື ເນັດຫຼຸດ)\nກະລຸນາກົດປຸ່ມ "ຢືນຢັນ" ใหม່ອີກຄັ້ງ');
             } finally {
                 btn.innerText = originalText;
                 btn.disabled = false;
