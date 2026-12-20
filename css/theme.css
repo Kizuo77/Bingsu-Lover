@@ -806,3 +806,281 @@ html:root body .dining-ticket:has(#group-63:target) #category-nav.category-nav a
 html:root body .dining-ticket #category-nav.category-nav a:focus-visible{outline:2px solid #6e1a29;outline-offset:2px}
 html:root body .dining-ticket #category-nav.category-nav a::after,html:root body .dining-ticket #category-nav.category-nav a::before{content:none!important}
 html:root body .dining-ticket .hero .hero-copy::after{pointer-events:none}
+
+/* Bingsu Lover — ROSE NOIR / NEW YEAR 2027
+   Modern editorial edition of the original Lao Imperial ticket.
+   Visual changes only. The existing form, order and POS code remain untouched. */
+:root{
+  --brand-accent:#a12355;
+  --brand-ink:#2d2430;
+  --brand-bg:#f4edf0;
+  --brand-pink:#fce8ed;
+  --brand-lavender:#f2e8ed;
+  --brand-cream:#fff8ed;
+  --gold:#d4ae70;
+  --ticket-style:newyear;
+  --ticket-lot:rose-noir-2027;
+  --ticket-seal-art:none;
+  --ticket-engraving:1;
+  --receipt-header:#321c2d;
+  --receipt-header-ink:#fff2df;
+  --receipt-greeting:HAPPY NEW YEAR 2027;
+  --receipt-mark:✦;
+  --receipt-motif:fireworks;
+  --receipt-solid:1;
+  --ticket-slip-paper:#fffaf7;
+  --ticket-slip-ink:#2d2430;
+  --ticket-slip-dark:#321c2d;
+  --ticket-slip-light:#fff2df;
+  --ticket-slip-edge:#c69b5c;
+  --ticket-slip-band:#f7e8e6;
+  --astral-paper:#fffaf7;
+  --astral-edge:#c69b5c;
+  --engraved-paper:#fffaf7;
+  --silk-font:"Manrope","Noto Sans Lao","Noto Sans Thai",system-ui,sans-serif;
+  --lao-font:"Noto Sans Lao","Noto Sans Thai","Manrope",system-ui,sans-serif;
+  --rn-dark:#321c2d;
+  --rn-accent:#a12355;
+  --rn-muted:#74636d;
+  --rn-paper:#fffaf7;
+  --rn-rule:#e8d5d9;
+  --rn-gold:#c69b5c;
+  --astral-foil-width:3px;
+  --astral-foil-image:repeating-linear-gradient(125deg,#ac7736 0,#dfb975 25px,#ffebbe 44px,#fff8e7 50px,#d9af6c 64px,#ac7736 100px);
+}
+html body{
+  background:#f4edf0!important;color:var(--brand-ink)!important;font-family:var(--silk-font)!important;
+}
+html:root body .dining-ticket{
+  --ticket-round:26px;--ticket-photo-round:19px;--ticket-control-round:13px;
+  --ticket-notch:12px;--ticket-surface:var(--rn-paper);--ticket-outer:var(--brand-bg);
+  --ticket-ink:var(--brand-ink);--ticket-outline:var(--rn-gold);--ticket-gold:var(--gold);
+  --ticket-rule:var(--rn-rule);--ticket-band:#f7e8e6;
+  --ticket-stripe:repeating-linear-gradient(90deg,#bc9860 0 5px,transparent 5px 11px);
+  background:var(--rn-paper)!important;
+  background-image:var(--ticket-paper-art)!important;
+  background-size:480px 240px!important;
+  border:1px solid var(--rn-gold)!important;border-radius:var(--ticket-round)!important;
+  box-shadow:0 20px 55px #4524371a,0 2px 8px #4524370a!important;
+  font-family:var(--silk-font)!important;
+}
+html:root body .dining-ticket::before{inset:5px;border-color:#c69b5c33!important}
+html:root body .dining-ticket::after{border-radius:inherit!important}
+html:root body .dining-ticket .site-header{
+  background:#fffaf7!important;min-height:0!important;padding:16px var(--ticket-gutter)!important;
+  border-bottom:1px solid #d9bf94!important;
+}
+html:root body .dining-ticket .brand{gap:10px!important;min-width:0!important}
+html:root body .dining-ticket .brand img{border:1px solid #ddc49b!important;box-shadow:none!important;object-fit:contain!important;background:#fff!important}
+html:root body .dining-ticket .brand-text>span{color:#321c2d!important;font:800 clamp(20px,3vw,29px)/1.2 var(--silk-font)!important;letter-spacing:-.045em!important}
+html:root body .dining-ticket .brand-text>small{color:#74636d!important;font:700 9px/1.5 var(--silk-font)!important;letter-spacing:.15em!important}
+html:root body .dining-ticket .brand-text>small::after{content:none!important}
+html:root body .dining-ticket .table-pill{color:#321c2d!important;border-left:1px dashed #cdb391!important;background:none!important}
+html:root body .dining-ticket .table-pill span{color:#74636d!important}
+html:root body .dining-ticket .table-pill strong{color:#a12355!important;font-family:var(--silk-font)!important;font-weight:800!important}
+html:root body .dining-ticket .hero,
+html:root body:has(#app) main>header{
+  background:var(--burst) left -76px top -78px/240px auto no-repeat,var(--burst) right -75px bottom -88px/250px auto no-repeat,radial-gradient(ellipse at 25% 80%,#732c50 0%,#49233f 45%,#281b2d 100%)!important;
+  border-radius:0!important;
+}
+html:root body .dining-ticket .hero{
+  padding:clamp(24px,4.4vw,49px) var(--ticket-gutter)!important;
+  grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;
+  gap:clamp(18px,4vw,46px)!important;align-items:center!important;
+}
+html:root body .dining-ticket .hero::before,html:root body .dining-ticket .hero::after{display:none!important}
+html:root body .dining-ticket .hero .hero-copy{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;
+  position:relative;min-width:0;isolation:isolate;gap:0!important;
+}
+html:root body .dining-ticket .hero .hero-copy::before{
+  content:"HAPPY NEW YEAR"!important;display:block!important;position:static!important;
+  white-space:normal!important;border:0!important;border-radius:0!important;background:none!important;
+  padding:0!important;margin:0 0 6px!important;color:#ffe5b2!important;
+  font:800 clamp(12px,1.5vw,17px)/1.4 var(--silk-font)!important;letter-spacing:.19em!important;text-shadow:none!important;
+}
+html:root body .dining-ticket .hero .hero-copy::after{
+  content:"2027"!important;display:block!important;order:1;position:static!important;
+  width:auto!important;height:auto!important;margin:0 0 11px!important;padding:0!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;transform:none!important;background:none!important;
+  font:800 clamp(62px,9.8vw,118px)/.94 var(--silk-font)!important;color:#ffedcd!important;
+  text-indent:0!important;letter-spacing:-.075em!important;text-shadow:none!important;animation:none!important;
+}
+html:root body .dining-ticket .hero .hero-copy h1{order:2;color:#fff8ef!important;font:700 clamp(18px,2.25vw,28px)/1.3 var(--silk-font)!important;letter-spacing:-.04em!important;margin:0 0 5px!important;text-shadow:none!important}
+html:root body .dining-ticket .hero .hero-copy h1 br{display:none!important}
+html:root body .dining-ticket .hero .hero-copy p{
+  display:block!important;order:3;color:#f6dfe9!important;font:500 clamp(12px,1.4vw,15px)/1.7 var(--lao-font)!important;margin:0 0 19px!important;
+}
+html:root body .dining-ticket .hero .hero-copy a{
+  order:4;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  color:#321c2d!important;background:#ffebc6!important;min-height:44px!important;
+  font:700 14px/1.5 var(--lao-font)!important;border:1px solid #ffedca!important;
+  border-radius:12px!important;padding:10px 20px!important;box-shadow:0 5px 18px #160e1b40!important;
+}
+html:root body .dining-ticket .hero .hero-copy a:hover{background:#fff6e5!important}
+html:root body .dining-ticket .hero .hero-photo.slideshow{
+  width:100%!important;min-width:0!important;height:auto!important;aspect-ratio:4/3!important;
+  border:2px solid #e8c78c!important;border-radius:19px!important;
+  box-shadow:0 0 0 4px #fce0b422,0 12px 28px #150d1755!important;
+}
+html:root body .dining-ticket .hero .hero-photo::before{border-radius:14px!important;outline:none!important}
+html:root body .dining-ticket .hero .hero-photo::after{border-radius:15px!important}
+html:root body .dining-ticket .ticket-menu-heading{
+  background:none!important;padding:9px 0 5px!important;border:0!important;
+}
+html:root body .dining-ticket .ticket-menu-heading h2{color:#321c2d!important;font:700 clamp(19px,2.3vw,24px)/1.5 var(--lao-font)!important}
+html:root body .dining-ticket .ticket-menu-heading>span{color:#74636d!important;font:700 10px/1.4 var(--silk-font)!important;letter-spacing:.14em!important}
+html:root body .dining-ticket #category-nav.category-nav{
+  width:100%!important;max-width:100%!important;margin:0!important;padding:10px var(--ticket-gutter) 12px!important;gap:7px!important;
+  background:#fffaf7!important;border-bottom:1px solid #e5d2d5!important;
+  box-shadow:none!important;scroll-padding-inline:var(--ticket-gutter);scrollbar-width:thin!important;
+}
+html:root body .dining-ticket #category-nav.category-nav :is(a,button){
+  display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;
+  background:#f5ecef!important;border:1px solid transparent!important;
+  color:#4b3544!important;font:600 13px/1.5 var(--lao-font)!important;
+  padding:9px 15px!important;min-height:42px!important;border-radius:11px!important;
+  white-space:normal!important;box-shadow:none!important;text-decoration:none!important;
+}
+html:root body .dining-ticket #category-nav.category-nav :is(a,button):is(.active,[aria-current=true],:hover,:focus-visible){
+  background:#321c2d!important;border-color:#321c2d!important;color:#fff8ef!important;box-shadow:none!important;
+}
+html:root body .dining-ticket #menu-container .menu-group{background-image:none!important;scroll-margin-top:76px}
+html:root body .dining-ticket #menu-container .menu-group:not(:first-child){background:var(--ticket-stripe) top left/100% 1px no-repeat!important}
+html:root body .dining-ticket #menu-container .group-title{
+  background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;color:#321c2d!important;font:700 clamp(17px,2vw,21px)/1.6 var(--lao-font)!important;
+  gap:9px!important;margin-bottom:10px!important;
+}
+html:root body .dining-ticket #menu-container .group-title::before{
+  content:"✦"!important;display:grid!important;place-items:center!important;background:#f2e3e7!important;
+  border:none!important;border-radius:8px!important;color:#a12355!important;font:700 13px/1 var(--silk-font)!important;
+  width:28px!important;height:28px!important;flex:0 0 28px!important;box-shadow:none!important;
+}
+html:root body .dining-ticket #menu-container .product-card{
+  background:#fffdfcde!important;border:1px solid #eadce0!important;border-radius:17px!important;
+  padding:11px!important;margin:0 0 10px!important;box-shadow:0 3px 8px #45243707!important;
+}
+html:root body .dining-ticket #menu-container .product-card h3{color:#321c2d!important;font:700 15px/1.6 var(--lao-font)!important}
+html:root body .dining-ticket #menu-container .product-card p{color:#a12355!important;font:800 18px/1.4 var(--silk-font)!important;font-variant-numeric:tabular-nums;}
+html:root body .dining-ticket #menu-container .product-image{border:0!important;box-shadow:none!important;border-radius:12px!important;background:#f2e5e7!important}
+html:root body .dining-ticket .product-card>div.flex-1>div:last-child>div{
+  border:1px solid #e4d2d8!important;background:#f9f1f3!important;border-radius:10px!important;color:#321c2d!important;
+}
+html:root body .dining-ticket .product-card button{border-radius:10px!important}
+html:root body .dining-ticket .product-card .special-tag{background:#ffedcc!important;color:#633c20!important;border:0!important}
+body .bg-pink-600,body .bg-pink-700{background:#a12355!important;color:#fff!important}
+body .bg-pink-600:hover{background:#801a44!important}
+body .text-pink-600,body .text-pink-700{color:#a12355!important}
+html:root body .dining-ticket .footer-note{
+  background:#321c2d!important;border-color:#d4ae70!important;padding-block:15px!important;
+}
+html:root body .dining-ticket .footer-note::before{background:none!important;content:"✦"!important;color:#f0cf92!important;display:grid!important;place-items:center!important;font-size:22px!important}
+html:root body .dining-ticket #cartBar{background:#fffaf7!important;border-top:1px dashed #d4ae70!important}
+html:root body .dining-ticket #cartBar #last-slip-button{background:#f3e7eb!important;color:#582a42!important;border:1px solid #e4cfd6!important;box-shadow:none!important}
+html:root body .dining-ticket #cartBar #cartTotal,html:root body .dining-ticket #cartBar .text-gray-500{color:#321c2d!important}
+html:root body:has(.dining-ticket) #optionModal>div,html:root body:has(.dining-ticket) #confirmCartModal>div{background:#fffaf7!important;border-color:#e3c6cf!important}
+html:root body:has(.dining-ticket) #topping-list label:has(input:checked){background:#f9e7ed!important;border-color:#d79cb4!important}
+html:root body:has(#app) main>header{
+  border:1px solid #d4ae70!important;border-radius:19px!important;padding:clamp(18px,3vw,32px)!important;
+  min-height:0!important;height:auto!important;color:#fff8ef!important;
+}
+html:root body:has(#app) main>header :is(h1,p,small){color:#fff8ef!important}
+html:root body:has(#app) main>header small::after{content:"HAPPY NEW YEAR 2027"!important;color:#ffe5b2!important;font:700 12px/1.5 var(--silk-font)!important;letter-spacing:.12em!important}
+html:root body:has(#app) main>header img{object-fit:contain!important;width:auto!important;height:auto!important;max-width:72px!important;max-height:72px!important;flex-shrink:0!important}
+html:root body:has(#app) :is(nav,#view section,#view article,#login,#dailyPreview,.receipt-preview){background:#fffaf7!important;color:#321c2d!important;border-color:#e8d5d9!important}
+html:root body:has(#app) .metric{color:#a12355!important}
+html:root body:has(#app) .brandmark{background:#a12355!important;color:#fff8ef!important}
+html:root body:has(#app) .fill{background:#a12355!important}
+html:root body:has(#app) .track{background:#f2e3e7!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #a12355!important;outline-offset:3px}
+@media(max-width:760px){
+  :root{--astral-foil-width:3px}
+  html:root body .dining-ticket{--ticket-round:22px;--ticket-notch:11px;}
+  html:root body .dining-ticket .site-header{padding:13px var(--ticket-gutter)!important}
+  html:root body .dining-ticket .hero{grid-template-columns:minmax(0,1fr)!important;padding:22px var(--ticket-gutter) 20px!important;gap:18px!important;background-position:left -55px top -60px,right -80px bottom -65px,center!important}
+  html:root body .dining-ticket .hero .hero-copy{align-items:center!important;text-align:center!important;}
+  html:root body .dining-ticket .hero .hero-copy::before{font-size:13px!important;letter-spacing:.18em!important}
+  html:root body .dining-ticket .hero .hero-copy::after{font-size:clamp(72px,22vw,100px)!important;margin-bottom:8px!important}
+  html:root body .dining-ticket .hero .hero-copy h1{font-size:21px!important}
+  html:root body .dining-ticket .hero .hero-copy p{font-size:13px!important;margin-bottom:14px!important}
+  html:root body .dining-ticket .hero .hero-photo.slideshow{aspect-ratio:16/9!important;border-radius:15px!important}
+  html:root body .dining-ticket .hero .hero-photo::before,html:root body .dining-ticket .hero .hero-photo::after{border-radius:11px!important}
+  html:root body .dining-ticket #menu-container .product-card{padding:9px!important;gap:9px!important}
+  html:root body .dining-ticket #menu-container .product-card h3{font-size:14px!important}
+  html:root body .dining-ticket #menu-container .product-card p{font-size:16px!important}
+  html:root body .dining-ticket .brand-text>span{font-size:clamp(17px,5vw,23px)!important}
+  html:root body:has(#app) main>header img{max-width:56px!important;max-height:56px!important}
+}
+@media(max-width:350px){
+  html:root body .dining-ticket .brand-text>small{letter-spacing:.08em!important}
+  html:root body .dining-ticket #menu-container .product-card{padding:7px!important;gap:8px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html:root body .dining-ticket::after,html:root body .dining-ticket .hero .hero-photo::after{animation:none!important}
+}
+
+html:root body .dining-ticket:has(#group-0:target) #category-nav.category-nav a[href="#group-0"],
+html:root body .dining-ticket:has(#group-1:target) #category-nav.category-nav a[href="#group-1"],
+html:root body .dining-ticket:has(#group-2:target) #category-nav.category-nav a[href="#group-2"],
+html:root body .dining-ticket:has(#group-3:target) #category-nav.category-nav a[href="#group-3"],
+html:root body .dining-ticket:has(#group-4:target) #category-nav.category-nav a[href="#group-4"],
+html:root body .dining-ticket:has(#group-5:target) #category-nav.category-nav a[href="#group-5"],
+html:root body .dining-ticket:has(#group-6:target) #category-nav.category-nav a[href="#group-6"],
+html:root body .dining-ticket:has(#group-7:target) #category-nav.category-nav a[href="#group-7"],
+html:root body .dining-ticket:has(#group-8:target) #category-nav.category-nav a[href="#group-8"],
+html:root body .dining-ticket:has(#group-9:target) #category-nav.category-nav a[href="#group-9"],
+html:root body .dining-ticket:has(#group-10:target) #category-nav.category-nav a[href="#group-10"],
+html:root body .dining-ticket:has(#group-11:target) #category-nav.category-nav a[href="#group-11"],
+html:root body .dining-ticket:has(#group-12:target) #category-nav.category-nav a[href="#group-12"],
+html:root body .dining-ticket:has(#group-13:target) #category-nav.category-nav a[href="#group-13"],
+html:root body .dining-ticket:has(#group-14:target) #category-nav.category-nav a[href="#group-14"],
+html:root body .dining-ticket:has(#group-15:target) #category-nav.category-nav a[href="#group-15"],
+html:root body .dining-ticket:has(#group-16:target) #category-nav.category-nav a[href="#group-16"],
+html:root body .dining-ticket:has(#group-17:target) #category-nav.category-nav a[href="#group-17"],
+html:root body .dining-ticket:has(#group-18:target) #category-nav.category-nav a[href="#group-18"],
+html:root body .dining-ticket:has(#group-19:target) #category-nav.category-nav a[href="#group-19"],
+html:root body .dining-ticket:has(#group-20:target) #category-nav.category-nav a[href="#group-20"],
+html:root body .dining-ticket:has(#group-21:target) #category-nav.category-nav a[href="#group-21"],
+html:root body .dining-ticket:has(#group-22:target) #category-nav.category-nav a[href="#group-22"],
+html:root body .dining-ticket:has(#group-23:target) #category-nav.category-nav a[href="#group-23"],
+html:root body .dining-ticket:has(#group-24:target) #category-nav.category-nav a[href="#group-24"],
+html:root body .dining-ticket:has(#group-25:target) #category-nav.category-nav a[href="#group-25"],
+html:root body .dining-ticket:has(#group-26:target) #category-nav.category-nav a[href="#group-26"],
+html:root body .dining-ticket:has(#group-27:target) #category-nav.category-nav a[href="#group-27"],
+html:root body .dining-ticket:has(#group-28:target) #category-nav.category-nav a[href="#group-28"],
+html:root body .dining-ticket:has(#group-29:target) #category-nav.category-nav a[href="#group-29"],
+html:root body .dining-ticket:has(#group-30:target) #category-nav.category-nav a[href="#group-30"],
+html:root body .dining-ticket:has(#group-31:target) #category-nav.category-nav a[href="#group-31"],
+html:root body .dining-ticket:has(#group-32:target) #category-nav.category-nav a[href="#group-32"],
+html:root body .dining-ticket:has(#group-33:target) #category-nav.category-nav a[href="#group-33"],
+html:root body .dining-ticket:has(#group-34:target) #category-nav.category-nav a[href="#group-34"],
+html:root body .dining-ticket:has(#group-35:target) #category-nav.category-nav a[href="#group-35"],
+html:root body .dining-ticket:has(#group-36:target) #category-nav.category-nav a[href="#group-36"],
+html:root body .dining-ticket:has(#group-37:target) #category-nav.category-nav a[href="#group-37"],
+html:root body .dining-ticket:has(#group-38:target) #category-nav.category-nav a[href="#group-38"],
+html:root body .dining-ticket:has(#group-39:target) #category-nav.category-nav a[href="#group-39"],
+html:root body .dining-ticket:has(#group-40:target) #category-nav.category-nav a[href="#group-40"],
+html:root body .dining-ticket:has(#group-41:target) #category-nav.category-nav a[href="#group-41"],
+html:root body .dining-ticket:has(#group-42:target) #category-nav.category-nav a[href="#group-42"],
+html:root body .dining-ticket:has(#group-43:target) #category-nav.category-nav a[href="#group-43"],
+html:root body .dining-ticket:has(#group-44:target) #category-nav.category-nav a[href="#group-44"],
+html:root body .dining-ticket:has(#group-45:target) #category-nav.category-nav a[href="#group-45"],
+html:root body .dining-ticket:has(#group-46:target) #category-nav.category-nav a[href="#group-46"],
+html:root body .dining-ticket:has(#group-47:target) #category-nav.category-nav a[href="#group-47"],
+html:root body .dining-ticket:has(#group-48:target) #category-nav.category-nav a[href="#group-48"],
+html:root body .dining-ticket:has(#group-49:target) #category-nav.category-nav a[href="#group-49"],
+html:root body .dining-ticket:has(#group-50:target) #category-nav.category-nav a[href="#group-50"],
+html:root body .dining-ticket:has(#group-51:target) #category-nav.category-nav a[href="#group-51"],
+html:root body .dining-ticket:has(#group-52:target) #category-nav.category-nav a[href="#group-52"],
+html:root body .dining-ticket:has(#group-53:target) #category-nav.category-nav a[href="#group-53"],
+html:root body .dining-ticket:has(#group-54:target) #category-nav.category-nav a[href="#group-54"],
+html:root body .dining-ticket:has(#group-55:target) #category-nav.category-nav a[href="#group-55"],
+html:root body .dining-ticket:has(#group-56:target) #category-nav.category-nav a[href="#group-56"],
+html:root body .dining-ticket:has(#group-57:target) #category-nav.category-nav a[href="#group-57"],
+html:root body .dining-ticket:has(#group-58:target) #category-nav.category-nav a[href="#group-58"],
+html:root body .dining-ticket:has(#group-59:target) #category-nav.category-nav a[href="#group-59"],
+html:root body .dining-ticket:has(#group-60:target) #category-nav.category-nav a[href="#group-60"],
+html:root body .dining-ticket:has(#group-61:target) #category-nav.category-nav a[href="#group-61"],
+html:root body .dining-ticket:has(#group-62:target) #category-nav.category-nav a[href="#group-62"],
+html:root body .dining-ticket:has(#group-63:target) #category-nav.category-nav a[href="#group-63"]{ background:#321c2d!important;color:#fff8ef!important;border-color:#321c2d!important;box-shadow:none!important }
